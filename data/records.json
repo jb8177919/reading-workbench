@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updatedAt": "2026-12-20T15:40:00+08:00",
+ "updatedAt": "2026-12-20T17:00:00+08:00",
  "owner": "jb8177919",
  "repo": "reading-workbench",
  "branch": "main",
@@ -9,22 +9,24 @@
  "notes": [],
  "highlights": {},
  "reviewLog": [],
- "aiReviews": [],
- "aiReports": [],
  "settings": {
   "dailyReview": 20,
   "dailyNew": 10,
   "readerZoom": 1.0,
   "bookshelfView": "grid",
-  "bookshelfZoom": 1.0
+  "bookshelfZoom": 1.0,
+  "dailyGoal": {"questions": 10, "reviews": 10, "feynman": 1}
  },
  "library": {
   "currentBook": "intimacy6",
   "currentChapter": "ch5",
-  "bookOrder": [
-   "intimacy6",
-   "handbook5",
-   "handbook-ext"
-  ]
- }
+  "bookOrder": ["intimacy6", "handbook5", "handbook-ext"],
+  "readingPos": {},
+  "chapterPos": {}
+ },
+ "aiReviews": [],
+ "aiReports": [],
+ "wrongbook": {},
+ "extQuestions": [],
+ "aiQA": []
 }
