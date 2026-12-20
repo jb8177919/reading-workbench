@@ -1,1 +1,30 @@
-{"schema":1,"updatedAt":"2026-12-20T14:20:00+08:00","owner":"jb8177919","repo":"reading-workbench","branch":"main","attempts":{},"feynman":{},"notes":[],"highlights":{},"reviewLog":[],"settings":{"dailyReview":20,"dailyNew":10,"readerZoom":1.0,"bookshelfView":"grid","bookshelfZoom":1.0},"library":{"currentBook":"intimacy6","currentChapter":"ch5","bookOrder":["intimacy6","handbook5","handbook-ext"]}}
+{
+ "schema": 1,
+ "updatedAt": "2026-12-20T15:40:00+08:00",
+ "owner": "jb8177919",
+ "repo": "reading-workbench",
+ "branch": "main",
+ "attempts": {},
+ "feynman": {},
+ "notes": [],
+ "highlights": {},
+ "reviewLog": [],
+ "aiReviews": [],
+ "aiReports": [],
+ "settings": {
+  "dailyReview": 20,
+  "dailyNew": 10,
+  "readerZoom": 1.0,
+  "bookshelfView": "grid",
+  "bookshelfZoom": 1.0
+ },
+ "library": {
+  "currentBook": "intimacy6",
+  "currentChapter": "ch5",
+  "bookOrder": [
+   "intimacy6",
+   "handbook5",
+   "handbook-ext"
+  ]
+ }
+}
